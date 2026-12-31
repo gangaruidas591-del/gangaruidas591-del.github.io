@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://gangaruidas591-del.github.io/sitemap.xml
